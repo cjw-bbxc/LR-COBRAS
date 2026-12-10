@@ -29,7 +29,9 @@ If you use LR-COBRAS in your research, please cite our paper:
   doi       = {10.1007/s00371-025-04054-w}
 }
 ```
-[![Paper][(https://img.shields.io/badge/Paper-DOI%3A10.1007%2Fs00371--025--04054--w-blue)](https://doi.org/10.1007/s00371-025-04054-w)](https://linkinghub.elsevier.com/retrieve/pii/S0895611125001326)
+
+[![Paper](https://img.shields.io/badge/Paper-Elsevier-blue)](https://linkinghub.elsevier.com/retrieve/pii/S0895611125001326)
+
 
 ## Background
 
