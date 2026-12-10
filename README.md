@@ -4,6 +4,7 @@
 
 ## Table of Contents
 
+- [Citation](#citation)
 - [Background](#background)
 - [Install](#install)
 - [Datasets](#datasets)
@@ -11,6 +12,23 @@
 - [Related Efforts](#related-efforts)
 - [Contact](#contact)
 - [License](#license)
+
+## Citation
+
+If you use LR-COBRAS in your research, please cite our paper:
+
+```bibtex
+@article{zhou2025logical,
+  title     = {Logical reasoning-enhanced interactive clustering: an efficient algorithm for large-scale datasets},
+  author    = {Zhou, Ning and Cao, Jiawei},
+  journal   = {The Visual Computer},
+  volume    = {41},
+  number    = {13},
+  pages     = {10559--10576},
+  year      = {2025},
+  doi       = {10.1007/s00371-025-04054-w}
+}
+
 
 ## Background
 
