@@ -28,6 +28,7 @@ If you use LR-COBRAS in your research, please cite our paper:
   year      = {2025},
   doi       = {10.1007/s00371-025-04054-w}
 }
+```
 
 ## Background
 
