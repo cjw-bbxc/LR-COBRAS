@@ -30,7 +30,7 @@ If you use LR-COBRAS in your research, please cite our paper:
 }
 ```
 
-[![Paper](https://img.shields.io/badge/Paper-Elsevier-blue)](https://linkinghub.elsevier.com/retrieve/pii/S0895611125001326)
+[![Paper](https://img.shields.io/badge/Paper-Springer-blue)](https://doi.org/10.1007/s00371-025-04054-w)
 
 
 ## Background
