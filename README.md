@@ -29,7 +29,6 @@ If you use LR-COBRAS in your research, please cite our paper:
   doi       = {10.1007/s00371-025-04054-w}
 }
 
-
 ## Background
 
 To address the challenges of high user involvement and low time efficiency in handling large datasets, we propose an
